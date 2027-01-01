@@ -9,11 +9,11 @@
 
 ## Things I've built
 
-**[pi-jev-compaction](https://github.com/Jul1en-Lin/pi-jev-compaction)** · <sub>690+ downloads</sub><br>Context compaction for Pi.
+**[pi-jev-compaction](https://github.com/Jul1en-Lin/pi-jev-compaction)** · **1,155** downloads<br>Context compaction for Pi.
 
-**[pi-image-placeholder](https://github.com/Jul1en-Lin/pi-image-placeholder)** · <sub>740+ downloads</sub><br>Image placeholders for Pi’s editor.
+**[pi-image-placeholder](https://github.com/Jul1en-Lin/pi-image-placeholder)** · **1,137** downloads<br>Image placeholders for Pi’s editor.
 
-**[siyuan-plugin-hugo](https://github.com/Jul1en-Lin/siyuan-plugin-hugo)** · <sub>100+ downloads</sub><br>Publish notes from SiYuan to Hugo.
+**[siyuan-plugin-hugo](https://github.com/Jul1en-Lin/siyuan-plugin-hugo)** · **100+** downloads<br>Publish notes from SiYuan to Hugo.
 
 ## Contributions
 
